@@ -61,40 +61,40 @@ Screenshots are stored in the `readme-image/` directory and are referenced with 
 
 ### Website
 
-Home page:
-
-![Pizzeria Basilikum website home page](readme-image/pb-project-8.png)
+<img src="readme-image/pb-project-8.png" alt="Pizzeria Basilikum website home page" width="780">
 
 Menu, product, cart, and account screens:
 
 | Menu | Product details |
 | --- | --- |
-| ![Website menu](readme-image/pb-project-9.png) | ![Website product details and cart](readme-image/pb-project-10.png) |
+| <img src="readme-image/pb-project-9.png" alt="Website menu" width="430"> | <img src="readme-image/pb-project-10.png" alt="Website product details and cart" width="430"> |
 
 | Cart | Login |
 | --- | --- |
-| ![Website cart](readme-image/pb-project-11.png) | ![Website login](readme-image/pb-project-12.png) |
+| <img src="readme-image/pb-project-11.png" alt="Website cart" width="430"> | <img src="readme-image/pb-project-12.png" alt="Website login" width="430"> |
 
 Registration and admin panel:
 
 | Registration | Admin panel |
 | --- | --- |
-| ![Website registration](readme-image/pb-project-13.png) | ![Admin orders panel](readme-image/pb-project-14.png) |
-| ![Admin finance and reporting screen](readme-image/pb-project-15.png) | |
+| <img src="readme-image/pb-project-13.png" alt="Website registration" width="430"> | <img src="readme-image/pb-project-14.png" alt="Admin orders panel" width="430"> |
+| <img src="readme-image/pb-project-15.png" alt="Admin finance and reporting screen" width="430"> | |
 
 ### Mobile app
 
 | Home | Menu | Cart |
 | --- | --- | --- |
-| ![Mobile home](readme-image/pb-mobil-1.png) | ![Mobile menu](readme-image/pb-mobil-2.png) | ![Mobile cart](readme-image/pb-mobil-3.png) |
+| <img src="readme-image/pb-mobil-1.png" alt="Mobile home" width="180"> | <img src="readme-image/pb-mobil-2.png" alt="Mobile menu" width="180"> | <img src="readme-image/pb-mobil-3.png" alt="Mobile cart" width="180"> |
 
 | Checkout | Order tracking | Account |
 | --- | --- | --- |
-| ![Mobile checkout](readme-image/pb-mobil-4.png) | ![Mobile order tracking](readme-image/pb-mobil-5.png) | ![Mobile account](readme-image/pb-mobil-6.png) |
+| <img src="readme-image/pb-mobil-4.png" alt="Mobile checkout" width="180"> | <img src="readme-image/pb-mobil-5.png" alt="Mobile order tracking" width="180"> | <img src="readme-image/pb-mobil-6.png" alt="Mobile account" width="180"> |
 
-| Admin | Order management | Terminal |
-| --- | --- | --- |
-| ![Mobile admin screen](readme-image/pb-mobil-7.png) | ![Mobile order management screen](readme-image/pb-mobil-8.png) | ![Order terminal](readme-image/printer.jpg) |
+The mobile app also includes an admin panel for order, menu, analytics, message, and site settings management. A mobile admin screenshot is not available yet.
+
+### Order terminal
+
+<img src="readme-image/printer.jpg" alt="Pizzeria Basilikum order terminal" width="280">
 
 ## License
 
